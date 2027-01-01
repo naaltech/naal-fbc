@@ -1,3 +1,7 @@
+---
+import CurrentYear from "@/components/CurrentYear.astro"
+---
+
 <footer class="bg-foreground text-background py-12">
   <div class="container mx-auto px-4 sm:px-6 lg:px-8">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -52,7 +56,7 @@
     </div>
 
     <div class="border-t border-background/20 mt-8 pt-8 text-center text-background/60">
-      <p>&copy; {new Date().getFullYear()} Nevzat Ayaz Anadolu Lisesi Fen Bilimleri Çalıştayı. | Bu proje <a href="https://raw.githubusercontent.com/naaltech/naal-fbc/refs/heads/main/LICENSE">GPLv3</a> ile lisanslanmıştır.</p>
+      <p>&copy; <CurrentYear /> Nevzat Ayaz Anadolu Lisesi Fen Bilimleri Çalıştayı. | Bu proje <a href="https://raw.githubusercontent.com/naaltech/naal-fbc/refs/heads/main/LICENSE">GPLv3</a> ile lisanslanmıştır.</p>
       <p>Açık Kaynak: <a href="https://github.com/naaltech/naal-fbc">GitHub</a></p>
     </div>
   </div>
